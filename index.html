@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iRecord — Minimal Windows screen recorder</title>
+<meta name="description" content="iRecord is a tiny Windows tray app for full-screen, region and window recording. MP4, MKV, MOV, WebM and GIF output, global hotkeys, audio, mouse effects, screenshots and a headless CLI.">
+<meta name="theme-color" content="#0b0d11">
+<meta property="og:type" content="website">
+<meta property="og:title" content="iRecord — Minimal Windows screen recorder">
+<meta property="og:description" content="Full-screen, region and window recording for Windows in a tiny tray app. MP4 / MKV / MOV / WebM / GIF.">
+<meta property="og:image" content="assets/img/settings.png">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="13" rx="2.2"/><path d="M8.5 20.5h7M12 16.5v4"/><circle cx="18" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-crop" viewBox="0 0 24 24"><path d="M6.5 2.5v13a2 2 0 0 0 2 2h13"/><path d="M2.5 6.5h13a2 2 0 0 1 2 2v13"/></symbol>
+  <symbol id="i-window" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2.2"/><path d="M2.5 9h19"/><circle cx="6" cy="6.5" r=".9" fill="currentColor" stroke="none"/><circle cx="8.8" cy="6.5" r=".9" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.2"/><path d="M6 10h.01M9.3 10h.01M12.6 10h.01M15.9 10h.01M9.3 13h.01M12.6 13h.01M15.9 13h.01M7 15.5h10"/></symbol>
+  <symbol id="i-mouse" viewBox="0 0 24 24"><path d="M12 2.8a6 6 0 0 1 6 6v6.4a6 6 0 0 1-12 0V8.8a6 6 0 0 1 6-6Z"/><path d="M12 3v5"/><path d="M6 8.8h12"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="17" rx="2.4"/><path d="m6.5 9 3 3-3 3M12 15.5h5"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2.2"/><circle cx="8.2" cy="9.2" r="1.5"/><path d="m4 17 4.6-4.6a1.6 1.6 0 0 1 2.3 0l2.3 2.3 1.6-1.6a1.6 1.6 0 0 1 2.3 0L21 17.2"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M3 12h18M12 2.8c2.4 2.5 3.7 5.8 3.7 9.2s-1.3 6.7-3.7 9.2c-2.4-2.5-3.7-5.8-3.7-9.2S9.6 5.3 12 2.8Z"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v11M7.8 10.6 12 14.8l4.2-4.2"/><path d="M4.5 16.5v2.2a1.8 1.8 0 0 0 1.8 1.8h11.4a1.8 1.8 0 0 0 1.8-1.8v-2.2"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2.2a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-1.9c-2.7.6-3.3-1.2-3.3-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.2-4.5-1.1-4.5-4.9 0-1.1.4-2 1-2.7-.1-.2-.4-1.2.1-2.5 0 0 .8-.3 2.7 1a9.3 9.3 0 0 1 4.9 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.5.6.7 1 1.6 1 2.7 0 3.8-2.3 4.7-4.5 4.9.3.3.6.9.6 1.8v2.7c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5-10-6.5Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m20 20-4.6-4.6M10.8 8v5.6M8 10.8h5.6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h14M13 6.5l5.5 5.5-5.5 5.5"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="iRecord home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="13.5" fill="none" stroke="currentColor" stroke-width="3.2"/>
+        <circle class="brand-dot" cx="20" cy="20" r="5.2"/>
+      </svg>
+      <span class="brand-name">iRecord</span>
+      <span class="brand-ver">1.5.4</span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#screenshots" data-i18n="nav.screenshots">Screenshots</a>
+      <a href="#cli" data-i18n="nav.cli">CLI</a>
+      <a href="#download" data-i18n="nav.download">Download</a>
+    </nav>
+
+    <div class="lang" role="group" aria-label="Language / 语言">
+      <button type="button" data-lang="en" class="is-active" aria-pressed="true">EN</button>
+      <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="badge"><span class="badge-dot"></span><span data-i18n="hero.badge">Free · Native · Windows</span></p>
+        <h1 data-i18n="hero.title">Screen recording,<br><em>without the clutter.</em></h1>
+        <p class="lede" data-i18n="hero.desc">A tiny tray app for full-screen, region and window recording — MP4, MKV, MOV, WebM and GIF, with global hotkeys, audio, mouse effects and a headless CLI for automation.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/linimbus/iRecord/releases/latest" target="_blank" rel="noopener">
+            <svg class="ic"><use href="#i-download"/></svg><span data-i18n="hero.cta.download">Download for Windows</span>
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/linimbus/iRecord" target="_blank" rel="noopener">
+            <svg class="ic"><use href="#i-github"/></svg><span data-i18n="hero.cta.source">View source</span>
+          </a>
+        </div>
+        <ul class="meta-chips">
+          <li>Windows 10 2004+</li>
+          <li>x64</li>
+          <li>.NET 10</li>
+          <li>MP4 · MKV · MOV · WebM · GIF</li>
+        </ul>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="stage">
+          <div class="stage-desktop">
+            <div class="fake-win fake-a"><i></i><i></i><i></i></div>
+            <div class="fake-win fake-b"><span></span><span></span><span></span><span></span></div>
+            <div class="fake-win fake-c"><span></span><span></span></div>
+          </div>
+          <div class="stage-frame"></div>
+          <div class="rec-chip"><span class="rec-dot"></span>REC <b>00:12</b></div>
+          <img class="float float-bar" src="assets/img/recording-bar.png" alt="" width="462" height="72">
+          <img class="float float-panel" src="assets/img/main-panel.png" alt="" width="534" height="60">
+        </div>
+        <div class="stage-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <p class="kicker" data-i18n="features.kicker">Features</p>
+      <h2 data-i18n="features.title">Everything you need. Nothing you don't.</h2>
+      <p class="section-desc" data-i18n="features.desc">Built for quick captures: start from the tray or a hotkey, stop when you're done, and get a clean file in the folder you chose.</p>
+
+      <div class="cards">
+        <article class="card reveal">
+          <span class="card-icon"><svg class="ic"><use href="#i-monitor"/></svg></span>
+          <h3 data-i18n="f1.title">Three capture scopes</h3>
+          <p data-i18n="f1.desc">Record the full screen, drag a region, or pick a window. With multiple monitors, a red frame follows the mouse so you always know what gets captured.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon"><svg class="ic"><use href="#i-keyboard"/></svg></span>
+          <h3 data-i18n="f2.title">Global hotkeys</h3>
+          <p data-i18n="f2.desc">Start, stop and pause from anywhere with F9 / F10 / F11. Screenshot and panel shortcuts are configurable in Settings.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon"><svg class="ic"><use href="#i-mouse"/></svg></span>
+          <h3 data-i18n="f3.title">Audio &amp; mouse effects</h3>
+          <p data-i18n="f3.desc">Mix system sound with your microphone, show the pointer, or highlight left and right clicks with colored ripples.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon"><svg class="ic"><use href="#i-terminal"/></svg></span>
+          <h3 data-i18n="f4.title">Headless CLI</h3>
+          <p data-i18n="f4.desc">iRecord-cli.exe records with no UI and returns JSON. Synchronous, script-friendly, and designed for LLM tool calls.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon"><svg class="ic"><use href="#i-image"/></svg></span>
+          <h3 data-i18n="f5.title">Screenshots &amp; editor</h3>
+          <p data-i18n="f5.desc">Region, multi-region, window and scrolling long screenshots. Annotate with shapes, text, numbers, mosaics, freehand drawing, OCR and resizing.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon"><svg class="ic"><use href="#i-globe"/></svg></span>
+          <h3 data-i18n="f6.title">Eight languages</h3>
+          <p data-i18n="f6.desc">English, Simplified and Traditional Chinese, Japanese, Korean, German, French and Spanish — with a pause that keeps audio and video in sync.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section shots-section" id="screenshots">
+    <div class="wrap">
+      <p class="kicker" data-i18n="shots.kicker">Screenshots</p>
+      <h2 data-i18n="shots.title">Small panels, serious tools</h2>
+      <p class="section-desc" data-i18n="shots.desc">Click any screenshot to view it at full size.</p>
+
+      <div class="shots">
+        <figure class="shot reveal">
+          <button type="button" class="shot-media" data-full="assets/img/settings.png" data-cap-key="shot.settings.title">
+            <img src="assets/img/settings.png" alt="iRecord settings window" width="1000" height="885" loading="lazy">
+            <span class="shot-zoom"><svg class="ic"><use href="#i-zoom"/></svg></span>
+          </button>
+          <figcaption>
+            <span class="shot-tag" data-i18n="shot.settings.tag">Settings</span>
+            <h3 data-i18n="shot.settings.title">Tune it once</h3>
+            <p data-i18n="shot.settings.desc">Language, format, quality, frame rate, audio, hotkeys, opacity, output folder and FFmpeg path.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot reveal">
+          <button type="button" class="shot-media" data-full="assets/img/image-editor.png" data-cap-key="shot.editor.title">
+            <img src="assets/img/image-editor.png" alt="iRecord screenshot editor" width="1050" height="791" loading="lazy">
+            <span class="shot-zoom"><svg class="ic"><use href="#i-zoom"/></svg></span>
+          </button>
+          <figcaption>
+            <span class="shot-tag" data-i18n="shot.editor.tag">Editor</span>
+            <h3 data-i18n="shot.editor.title">Annotate in seconds</h3>
+            <p data-i18n="shot.editor.desc">Shapes, arrows, text, numbered steps, mosaics, freehand drawing, zoom, resize and OCR — with unlimited undo.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot shot-compact reveal">
+          <button type="button" class="shot-media media-center" data-full="assets/img/main-panel.png" data-cap-key="shot.panel.title">
+            <img src="assets/img/main-panel.png" alt="iRecord control panel" width="534" height="60" loading="lazy">
+            <span class="shot-zoom"><svg class="ic"><use href="#i-zoom"/></svg></span>
+          </button>
+          <figcaption>
+            <span class="shot-tag" data-i18n="shot.panel.tag">Panel</span>
+            <h3 data-i18n="shot.panel.title">One click away</h3>
+            <p data-i18n="shot.panel.desc">Pin, screenshot and record actions grouped in a compact bar that stays out of your way.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot shot-compact reveal">
+          <button type="button" class="shot-media media-center" data-full="assets/img/recording-bar.png" data-cap-key="shot.bar.title">
+            <img src="assets/img/recording-bar.png" alt="iRecord recording bar" width="462" height="72" loading="lazy">
+            <span class="shot-zoom"><svg class="ic"><use href="#i-zoom"/></svg></span>
+          </button>
+          <figcaption>
+            <span class="shot-tag" data-i18n="shot.bar.tag">Recording bar</span>
+            <h3 data-i18n="shot.bar.title">Live feedback</h3>
+            <p data-i18n="shot.bar.desc">Elapsed time, five-cell system and mic levels, pause, stop and hide — excluded from the recording.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section formats-section">
+    <div class="wrap">
+      <div class="format-band">
+        <div class="format-intro">
+          <p class="kicker" data-i18n="fmt.kicker">Output</p>
+          <h2 data-i18n="fmt.title">One recording, five formats</h2>
+          <p class="section-desc" data-i18n="fmt.desc">MP4 is produced natively with hardware encoding. Other containers are converted with FFmpeg only when you need them.</p>
+        </div>
+        <ul class="format-list">
+          <li>
+            <span class="fmt-name">MP4</span>
+            <span class="fmt-desc" data-i18n="fmt.mp4">Native H.264 · no FFmpeg required</span>
+          </li>
+          <li>
+            <span class="fmt-name">MKV <i>/</i> MOV</span>
+            <span class="fmt-desc" data-i18n="fmt.remux">H.264 stream copy · fast</span>
+          </li>
+          <li>
+            <span class="fmt-name">WebM <i>/</i> GIF</span>
+            <span class="fmt-desc" data-i18n="fmt.transcode">VP9 + Opus / GIF via FFmpeg</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cli-section" id="cli">
+    <div class="wrap cli-grid">
+      <div class="cli-copy">
+        <p class="kicker" data-i18n="cli.kicker">Automation</p>
+        <h2 data-i18n="cli.title">Scriptable by design</h2>
+        <p class="section-desc" data-i18n="cli.desc">iRecord-cli.exe blocks until the file is encoded, prints one JSON object with --json, and returns meaningful exit codes. It is built for CI jobs, batch capture and AI agents.</p>
+        <ul class="ticks">
+          <li><span class="tick-dot"></span><span data-i18n="cli.p1">List monitors and capturable windows as JSON.</span></li>
+          <li><span class="tick-dot"></span><span data-i18n="cli.p2">Choose full screen, region or window; set duration, FPS, format, audio and mouse mode per run.</span></li>
+          <li><span class="tick-dot"></span><span data-i18n="cli.p3">Exit codes: 0 success, 1 recording failed, 2 bad arguments.</span></li>
+          <li><span class="tick-dot"></span><span data-i18n="cli.p4">Use --result-file when stdout cannot be captured.</span></li>
+        </ul>
+        <a class="link-arrow" href="https://github.com/linimbus/iRecord#headless-cli-automation--llms" target="_blank" rel="noopener">
+          <span data-i18n="cli.more">Read the CLI guide</span><svg class="ic"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+
+      <div class="terminal reveal" aria-label="CLI example">
+        <div class="term-bar"><span class="t-red"></span><span class="t-yellow"></span><span class="t-green"></span><em>PowerShell</em></div>
+<pre><code><span class="c-cmd">$</span> iRecord-cli.exe record --mode window --window notepad `
+    --duration 10 --format mp4 --json
+<span class="c-json">{
+  <span class="c-key">"success"</span>: <span class="c-bool">true</span>,
+  <span class="c-key">"path"</span>: <span class="c-str">"C:\\Users\\me\\Videos\\iRecord\\iRecord_20261129_120000.mp4"</span>,
+  <span class="c-key">"width"</span>: <span class="c-num">1280</span>,
+  <span class="c-key">"height"</span>: <span class="c-num">720</span>,
+  <span class="c-key">"fps"</span>: <span class="c-num">30</span>,
+  <span class="c-key">"durationSeconds"</span>: <span class="c-num">10.02</span>,
+  <span class="c-key">"sizeBytes"</span>: <span class="c-num">4821307</span>
+}</span></code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="section download-section" id="download">
+    <div class="wrap">
+      <div class="dl-card reveal">
+        <div class="dl-main">
+          <p class="kicker" data-i18n="dl.kicker">Download</p>
+          <h2 data-i18n="dl.title">Get iRecord 1.5.4</h2>
+          <p class="section-desc" data-i18n="dl.desc">Framework-dependent, single-file build. Unzip, keep ScreenRecorderLib.dll next to the executables, and run iRecord.exe.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/linimbus/iRecord/releases/latest" target="_blank" rel="noopener">
+              <svg class="ic"><use href="#i-download"/></svg><span data-i18n="dl.cta">Download the latest release</span>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/linimbus/iRecord" target="_blank" rel="noopener">
+              <svg class="ic"><use href="#i-github"/></svg><span data-i18n="dl.source">Source code</span>
+            </a>
+          </div>
+        </div>
+        <div class="dl-req">
+          <h3 data-i18n="dl.req.title">Requirements</h3>
+          <ul>
+            <li data-i18n="dl.req1">Windows 10 2004+ or Windows 11, x64</li>
+            <li data-i18n="dl.req2">.NET 10 Desktop Runtime</li>
+            <li data-i18n="dl.req3">Visual C++ 2015–2022 Redistributable (x64)</li>
+            <li data-i18n="dl.req4">FFmpeg only for MKV / MOV / WebM / GIF</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <svg class="brand-mark small" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="13.5" fill="none" stroke="currentColor" stroke-width="3.2"/>
+        <circle class="brand-dot" cx="20" cy="20" r="5.2"/>
+      </svg>
+      <span>iRecord</span>
+    </div>
+    <p class="footer-note" data-i18n="footer.note">Built with ScreenRecorderLib and FFmpeg. Requires an unlocked, interactive Windows desktop.</p>
+    <p class="footer-links">
+      <a href="https://github.com/linimbus/iRecord" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/linimbus/iRecord/releases" target="_blank" rel="noopener" data-i18n="footer.releases">Releases</a>
+      <a href="https://github.com/linimbus/iRecord/blob/main/docs/PROJECT_STRUCTURE.md" target="_blank" rel="noopener" data-i18n="footer.docs">Docs</a>
+    </p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" hidden>
+  <button type="button" class="lb-close" aria-label="Close">&times;</button>
+  <figure>
+    <img src="" alt="">
+    <figcaption></figcaption>
+  </figure>
+</div>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
