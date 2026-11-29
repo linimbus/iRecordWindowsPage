@@ -13,7 +13,6 @@
       "hero.title": "Screen recording,<br><em>without the clutter.</em>",
       "hero.desc": "A tiny tray app for full-screen, region and window recording — MP4, MKV, MOV, WebM and GIF, with global hotkeys, audio, mouse effects and a headless CLI for automation.",
       "hero.cta.download": "Download for Windows",
-      "hero.cta.source": "View source",
 
       "features.kicker": "Features",
       "features.title": "Everything you need. Nothing you don't.",
@@ -63,22 +62,18 @@
       "cli.p2": "Choose full screen, region or window; set duration, FPS, format, audio and mouse mode per run.",
       "cli.p3": "Exit codes: 0 success, 1 recording failed, 2 bad arguments.",
       "cli.p4": "Use --result-file when stdout cannot be captured.",
-      "cli.more": "Read the CLI guide",
 
       "dl.kicker": "Download",
       "dl.title": "Get iRecord 1.5.4",
       "dl.desc": "Framework-dependent, single-file build. Unzip, keep ScreenRecorderLib.dll next to the executables, and run iRecord.exe.",
       "dl.cta": "Download the latest release",
-      "dl.source": "Source code",
       "dl.req.title": "Requirements",
       "dl.req1": "Windows 10 2004+ or Windows 11, x64",
       "dl.req2": ".NET 10 Desktop Runtime",
       "dl.req3": "Visual C++ 2015–2022 Redistributable (x64)",
       "dl.req4": "FFmpeg only for MKV / MOV / WebM / GIF",
 
-      "footer.note": "Built with ScreenRecorderLib and FFmpeg. Requires an unlocked, interactive Windows desktop.",
-      "footer.releases": "Releases",
-      "footer.docs": "Docs"
+      "footer.note": "Built with ScreenRecorderLib and FFmpeg. Requires an unlocked, interactive Windows desktop."
     },
 
     zh: {
@@ -91,7 +86,6 @@
       "hero.title": "录屏，<br><em>也可以很轻。</em>",
       "hero.desc": "一个极简的 Windows 托盘录屏工具：全屏、区域、窗口录制，支持 MP4、MKV、MOV、WebM 和 GIF，内置全局快捷键、音频、鼠标效果，并提供面向自动化的无头命令行。",
       "hero.cta.download": "下载 Windows 版",
-      "hero.cta.source": "查看源码",
 
       "features.kicker": "功能",
       "features.title": "需要的都有，多余的不要。",
@@ -141,22 +135,18 @@
       "cli.p2": "每次运行可指定全屏、区域或窗口，以及时长、帧率、格式、音频与鼠标模式。",
       "cli.p3": "退出码：0 成功，1 录制失败，2 参数错误。",
       "cli.p4": "无法捕获 stdout 时使用 --result-file。",
-      "cli.more": "阅读命令行文档",
 
       "dl.kicker": "下载",
       "dl.title": "获取 iRecord 1.5.4",
       "dl.desc": "框架依赖的单文件构建。解压后保持 ScreenRecorderLib.dll 与可执行文件同目录，运行 iRecord.exe 即可。",
       "dl.cta": "下载最新版本",
-      "dl.source": "源代码",
       "dl.req.title": "环境要求",
       "dl.req1": "Windows 10 2004+ 或 Windows 11，x64",
       "dl.req2": ".NET 10 桌面运行时",
       "dl.req3": "Visual C++ 2015–2022 运行库（x64）",
       "dl.req4": "MKV / MOV / WebM / GIF 需要 FFmpeg",
 
-      "footer.note": "基于 ScreenRecorderLib 与 FFmpeg 构建。需要已登录且未锁屏的交互式 Windows 桌面。",
-      "footer.releases": "版本发布",
-      "footer.docs": "文档"
+      "footer.note": "基于 ScreenRecorderLib 与 FFmpeg 构建。需要已登录且未锁屏的交互式 Windows 桌面。"
     }
   };
 

@@ -27,10 +27,8 @@
   <symbol id="i-image" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2.2"/><circle cx="8.2" cy="9.2" r="1.5"/><path d="m4 17 4.6-4.6a1.6 1.6 0 0 1 2.3 0l2.3 2.3 1.6-1.6a1.6 1.6 0 0 1 2.3 0L21 17.2"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M3 12h18M12 2.8c2.4 2.5 3.7 5.8 3.7 9.2s-1.3 6.7-3.7 9.2c-2.4-2.5-3.7-5.8-3.7-9.2S9.6 5.3 12 2.8Z"/></symbol>
   <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v11M7.8 10.6 12 14.8l4.2-4.2"/><path d="M4.5 16.5v2.2a1.8 1.8 0 0 0 1.8 1.8h11.4a1.8 1.8 0 0 0 1.8-1.8v-2.2"/></symbol>
-  <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2.2a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-1.9c-2.7.6-3.3-1.2-3.3-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.2-4.5-1.1-4.5-4.9 0-1.1.4-2 1-2.7-.1-.2-.4-1.2.1-2.5 0 0 .8-.3 2.7 1a9.3 9.3 0 0 1 4.9 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.5.6.7 1 1.6 1 2.7 0 3.8-2.3 4.7-4.5 4.9.3.3.6.9.6 1.8v2.7c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2Z" fill="currentColor" stroke="none"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5-10-6.5Z" fill="currentColor" stroke="none"/></symbol>
   <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m20 20-4.6-4.6M10.8 8v5.6M8 10.8h5.6"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h14M13 6.5l5.5 5.5-5.5 5.5"/></symbol>
 </svg>
 
 <header class="site-header">
@@ -68,9 +66,6 @@
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://github.com/linimbus/iRecord/releases/latest" target="_blank" rel="noopener">
             <svg class="ic"><use href="#i-download"/></svg><span data-i18n="hero.cta.download">Download for Windows</span>
-          </a>
-          <a class="btn btn-ghost" href="https://github.com/linimbus/iRecord" target="_blank" rel="noopener">
-            <svg class="ic"><use href="#i-github"/></svg><span data-i18n="hero.cta.source">View source</span>
           </a>
         </div>
         <ul class="meta-chips">
@@ -235,9 +230,6 @@
           <li><span class="tick-dot"></span><span data-i18n="cli.p3">Exit codes: 0 success, 1 recording failed, 2 bad arguments.</span></li>
           <li><span class="tick-dot"></span><span data-i18n="cli.p4">Use --result-file when stdout cannot be captured.</span></li>
         </ul>
-        <a class="link-arrow" href="https://github.com/linimbus/iRecord#headless-cli-automation--llms" target="_blank" rel="noopener">
-          <span data-i18n="cli.more">Read the CLI guide</span><svg class="ic"><use href="#i-arrow"/></svg>
-        </a>
       </div>
 
       <div class="terminal reveal" aria-label="CLI example">
@@ -268,9 +260,6 @@
             <a class="btn btn-primary" href="https://github.com/linimbus/iRecord/releases/latest" target="_blank" rel="noopener">
               <svg class="ic"><use href="#i-download"/></svg><span data-i18n="dl.cta">Download the latest release</span>
             </a>
-            <a class="btn btn-ghost" href="https://github.com/linimbus/iRecord" target="_blank" rel="noopener">
-              <svg class="ic"><use href="#i-github"/></svg><span data-i18n="dl.source">Source code</span>
-            </a>
           </div>
         </div>
         <div class="dl-req">
@@ -297,11 +286,6 @@
       <span>iRecord</span>
     </div>
     <p class="footer-note" data-i18n="footer.note">Built with ScreenRecorderLib and FFmpeg. Requires an unlocked, interactive Windows desktop.</p>
-    <p class="footer-links">
-      <a href="https://github.com/linimbus/iRecord" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://github.com/linimbus/iRecord/releases" target="_blank" rel="noopener" data-i18n="footer.releases">Releases</a>
-      <a href="https://github.com/linimbus/iRecord/blob/main/docs/PROJECT_STRUCTURE.md" target="_blank" rel="noopener" data-i18n="footer.docs">Docs</a>
-    </p>
   </div>
 </footer>
 
