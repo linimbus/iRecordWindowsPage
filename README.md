@@ -2,6 +2,8 @@
 
 Landing page for [iRecord](https://github.com/linimbus/iRecord) — a minimal Windows screen recorder.
 
+Current release: **1.6.6** (x86 / x64 / ARM64). Release notes and packages are published in this repository's Releases tab.
+
 Static site (HTML / CSS / vanilla JS) deployed with GitHub Pages:
 
 - `index.html` — single page, English by default with an English / 中文 toggle
