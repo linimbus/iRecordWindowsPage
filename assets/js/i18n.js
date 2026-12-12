@@ -8,7 +8,6 @@
       "nav.screenshots": "Screenshots",
       "nav.cli": "CLI",
       "nav.download": "Download",
-      "nav.changelog": "Changelog",
 
       "hero.badge": "Free · Native · Windows",
       "hero.title": "Screen recording,<br><em>without the clutter.</em>",
@@ -80,16 +79,6 @@
       "dl.req3": "Visual C++ 2015–2022 Redistributable (matching architecture)",
       "dl.req4": "FFmpeg only for MKV / MOV / WebM / GIF",
 
-      "log.kicker": "Changelog",
-      "log.title": "Every 1.6.x release",
-      "log.desc": "The complete 1.6 line, from the all-screen recording release to the latest editor performance work.",
-      "log.r166": "Large-image editor performance, wider zoom, vertical panel width fix, slower scrolling capture with stable stitching and Space/Esc stop.",
-      "log.r165": "Continuous countdown frame, smooth window-move tracking, horizontal/vertical panel layouts with edge and taskbar snapping.",
-      "log.r164": "Eraser, six customisable colour swatches, empty editor with any-image loading, 3 s countdown, open-source notices, x86/x64/ARM64 builds.",
-      "log.r163": "CLI screenshot command, all-screens CLI recording, start with Windows, editor colour picker and timed screenshots.",
-      "log.r161": "Per-mode recording hotkeys, seven configurable screenshot hotkeys, separate hotkey windows and a compact two-column settings layout.",
-      "log.r160": "All-screen recording, full/all-screen screenshots, scrolling-region capture, a 3-button screenshot panel and unified icons.",
-
       "footer.note": "Built with ScreenRecorderLib and FFmpeg. Requires an unlocked, interactive Windows desktop."
     },
 
@@ -98,7 +87,6 @@
       "nav.screenshots": "截图",
       "nav.cli": "命令行",
       "nav.download": "下载",
-      "nav.changelog": "更新记录",
 
       "hero.badge": "免费 · 原生 · Windows",
       "hero.title": "录屏，<br><em>也可以很轻。</em>",
@@ -169,16 +157,6 @@
       "dl.req2": ".NET 10 桌面运行时（与系统架构一致）",
       "dl.req3": "Visual C++ 2015–2022 运行库（与系统架构一致）",
       "dl.req4": "MKV / MOV / WebM / GIF 需要 FFmpeg",
-
-      "log.kicker": "更新记录",
-      "log.title": "1.6.x 全部版本",
-      "log.desc": "从多屏录制到最新的大图编辑性能优化，完整记录 1.6 系列。",
-      "log.r166": "大图编辑器性能与更宽缩放、纵向面板首次启动宽度修复、滚动截图降速与稳定拼接、Space/Esc 停止。",
-      "log.r165": "倒计时红框连续显示、窗口移动/缩放平滑跟随、横向/纵向面板与边缘任务栏吸附。",
-      "log.r164": "橡皮擦、6 个可自定义色块、空白编辑器载入任意图片、3 秒倒计时、开源声明、x86/x64/ARM64 三架构。",
-      "log.r163": "命令行截图、多屏命令行录制、随系统启动、编辑器取色器与定时截图。",
-      "log.r161": "录制快捷键按模式拆分、7 项截图快捷键、独立快捷键窗口与紧凑双列设置。",
-      "log.r160": "多屏录制、全屏/多屏截图、区域滚动截图、3 按钮截图面板与统一图标。",
 
       "footer.note": "基于 ScreenRecorderLib 与 FFmpeg 构建。需要已登录且未锁屏的交互式 Windows 桌面。"
     }
