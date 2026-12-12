@@ -81,9 +81,8 @@
       "dl.req4": "FFmpeg only for MKV / MOV / WebM / GIF",
 
       "log.kicker": "Changelog",
-      "log.title": "Every 1.6.x release and commit",
+      "log.title": "Every 1.6.x release",
       "log.desc": "The complete 1.6 line, from the all-screen recording release to the latest editor performance work.",
-      "log.commits": "All commits in 1.6.x",
       "log.r166": "Large-image editor performance, wider zoom, vertical panel width fix, slower scrolling capture with stable stitching and Space/Esc stop.",
       "log.r165": "Continuous countdown frame, smooth window-move tracking, horizontal/vertical panel layouts with edge and taskbar snapping.",
       "log.r164": "Eraser, six customisable colour swatches, empty editor with any-image loading, 3 s countdown, open-source notices, x86/x64/ARM64 builds.",
@@ -172,9 +171,8 @@
       "dl.req4": "MKV / MOV / WebM / GIF 需要 FFmpeg",
 
       "log.kicker": "更新记录",
-      "log.title": "1.6.x 全部版本与提交",
+      "log.title": "1.6.x 全部版本",
       "log.desc": "从多屏录制到最新的大图编辑性能优化，完整记录 1.6 系列。",
-      "log.commits": "1.6.x 全部提交",
       "log.r166": "大图编辑器性能与更宽缩放、纵向面板首次启动宽度修复、滚动截图降速与稳定拼接、Space/Esc 停止。",
       "log.r165": "倒计时红框连续显示、窗口移动/缩放平滑跟随、横向/纵向面板与边缘任务栏吸附。",
       "log.r164": "橡皮擦、6 个可自定义色块、空白编辑器载入任意图片、3 秒倒计时、开源声明、x86/x64/ARM64 三架构。",
