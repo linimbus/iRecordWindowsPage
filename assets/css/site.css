@@ -794,55 +794,6 @@ h2 {
   color: var(--muted);
   font-size: 0.88rem;
 }
-.release-card a {
-  color: var(--accent-hi);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.76rem;
-}
-
-.commit-box {
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  background: rgba(255, 255, 255, 0.02);
-  overflow: hidden;
-}
-.commit-box summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 16px 20px;
-  cursor: pointer;
-  font-weight: 600;
-  list-style: none;
-}
-.commit-box summary::-webkit-details-marker { display: none; }
-.commit-count {
-  padding: 2px 9px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent-hi);
-  font-size: 0.72rem;
-}
-.commit-list {
-  margin: 0;
-  padding: 4px 20px 18px;
-  list-style: none;
-}
-.commit-list li {
-  display: grid;
-  grid-template-columns: 90px 100px 1fr;
-  gap: 14px;
-  padding: 8px 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
-  font-size: 0.84rem;
-}
-.commit-list a {
-  color: var(--accent-hi);
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-}
-.commit-list time { color: var(--muted); }
-.commit-list span { color: var(--text); }
-
 /* footer */
 
 .site-footer {
@@ -972,8 +923,6 @@ button:focus-visible {
   .section { padding: 54px 0; }
   .cards { grid-template-columns: 1fr; }
   .release-grid { grid-template-columns: 1fr; }
-  .commit-list li { grid-template-columns: 80px 1fr; }
-  .commit-list li span { grid-column: 1 / -1; }
   .card { padding: 22px 20px; }
   .format-band, .dl-card { padding: 26px 22px; border-radius: 18px; }
   .format-list li { flex-direction: column; align-items: flex-start; gap: 2px; }
