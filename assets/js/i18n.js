@@ -70,7 +70,7 @@
       "cli.p4": "Use --result-file when stdout cannot be captured.",
 
       "dl.kicker": "Download",
-      "dl.title": "Get iRecord 1.6.6",
+      "dl.title": "Get iRecord 1.6.7",
       "dl.desc": "Framework-dependent single-file build for x86, x64 and ARM64. Unzip, keep ScreenRecorderLib.dll next to the executables, and run iRecord.exe.",
       "dl.cta": "Download the latest release",
       "dl.req.title": "Requirements",
@@ -149,7 +149,7 @@
       "cli.p4": "无法捕获 stdout 时使用 --result-file。",
 
       "dl.kicker": "下载",
-      "dl.title": "获取 iRecord 1.6.6",
+      "dl.title": "获取 iRecord 1.6.7",
       "dl.desc": "提供 x86、x64 与 ARM64 的框架依赖单文件构建。解压后保持 ScreenRecorderLib.dll 与可执行文件同目录，运行 iRecord.exe 即可。",
       "dl.cta": "下载最新版本",
       "dl.req.title": "环境要求",
