@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>iRecord — Windows screen recorder, screenshots and editor</title>
-<meta name="description" content="iRecord 1.6.7 is a tiny Windows tray app for screen recording, seven screenshot modes, large-image annotation and a headless CLI. MP4, MKV, MOV, WebM and GIF; x86, x64 and ARM64.">
+<meta name="description" content="iRecord 1.8.8 is a tiny Windows tray app with a native capture engine for screen recording, seven screenshot modes, large-image annotation and a headless CLI. MP4, MKV, MOV, WebM and GIF; x86 and x64.">
 <meta name="theme-color" content="#0b0d11">
 <meta property="og:type" content="website">
 <meta property="og:title" content="iRecord — Windows screen recorder, screenshots and editor">
-<meta property="og:description" content="Recording, screenshots, a large-image editor and a headless CLI in a tiny tray app. MP4 / MKV / MOV / WebM / GIF for x86, x64 and ARM64.">
+<meta property="og:description" content="Native recording, screenshots, a large-image editor and a headless CLI in a tiny tray app. MP4 / MKV / MOV / WebM / GIF for x86 and x64.">
 <meta property="og:image" content="assets/img/settings.png">
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/site.css">
@@ -39,7 +39,7 @@
         <circle class="brand-dot" cx="20" cy="20" r="5.2"/>
       </svg>
       <span class="brand-name">iRecord</span>
-      <span class="brand-ver">1.6.7</span>
+      <span class="brand-ver">1.8.8</span>
     </a>
 
     <nav class="nav" aria-label="Main">
@@ -62,7 +62,7 @@
       <div class="hero-copy">
         <p class="badge"><span class="badge-dot"></span><span data-i18n="hero.badge">Free · Native · Windows</span></p>
         <h1 data-i18n="hero.title">Screen recording,<br><em>without the clutter.</em></h1>
-        <p class="lede" data-i18n="hero.desc">A tiny tray app for full-screen, region and window recording — MP4, MKV, MOV, WebM and GIF, with global hotkeys, audio, mouse effects and a headless CLI for automation.</p>
+        <p class="lede" data-i18n="hero.desc">A tiny tray app with a native capture engine for full-screen, region and window recording — MP4, MKV, MOV, WebM and GIF, with global hotkeys, audio, click highlight effects, configurable border colour and a headless CLI.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://github.com/linimbus/iRecordWindowsPage/releases/latest" target="_blank" rel="noopener">
             <svg class="ic"><use href="#i-download"/></svg><span data-i18n="hero.cta.download">Download for Windows</span>
@@ -70,7 +70,7 @@
         </div>
         <ul class="meta-chips">
           <li>Windows 10 2004+</li>
-          <li>x86 / x64 / ARM64</li>
+          <li>x86 / x64</li>
           <li>.NET 10</li>
           <li>MP4 · MKV · MOV · WebM · GIF</li>
         </ul>
@@ -103,12 +103,12 @@
         <article class="card reveal">
           <span class="card-icon"><svg class="ic"><use href="#i-monitor"/></svg></span>
           <h3 data-i18n="f1.title">Record every scenario</h3>
-          <p data-i18n="f1.desc">Full screen, all screens, a dragged region or one window. A 3-second countdown, pause/resume, and one MP4 per monitor for all-screen recordings.</p>
+          <p data-i18n="f1.desc">Full screen, all screens, a dragged region or one window. A configurable countdown, pause/resume, and one MP4 per monitor for all-screen recordings.</p>
         </article>
         <article class="card reveal">
           <span class="card-icon"><svg class="ic"><use href="#i-window"/></svg></span>
           <h3 data-i18n="f2.title">A frame that keeps up</h3>
-          <p data-i18n="f2.desc">The red capture frame stays visible through the countdown and follows a recorded window while it moves or resizes.</p>
+          <p data-i18n="f2.desc">The capture frame stays visible through the countdown and follows a recorded window while it moves or resizes. Pick from eight preset colours or any custom colour (default #FF2222); the same colour applies to the countdown frame and CLI recording.</p>
         </article>
         <article class="card reveal">
           <span class="card-icon"><svg class="ic"><use href="#i-crop"/></svg></span>
@@ -123,7 +123,7 @@
         <article class="card reveal">
           <span class="card-icon"><svg class="ic"><use href="#i-zoom"/></svg></span>
           <h3 data-i18n="f5.title">An editor built for big images</h3>
-          <p data-i18n="f5.desc">Eraser in three sizes, six square colour swatches with custom colours, OCR, resize and smooth wide-range zoom for very large or very long screenshots.</p>
+          <p data-i18n="f5.desc">Eraser in three sizes, customisable colour swatches, improved OCR and smooth wide-range zoom for very large or very long screenshots — with a vertical scrollbar when the zoomed image is taller than the window.</p>
         </article>
         <article class="card reveal">
           <span class="card-icon"><svg class="ic"><use href="#i-keyboard"/></svg></span>
@@ -138,7 +138,7 @@
         <article class="card reveal">
           <span class="card-icon"><svg class="ic"><use href="#i-play"/></svg></span>
           <h3 data-i18n="f8.title">Five output formats</h3>
-          <p data-i18n="f8.desc">Native MP4 without FFmpeg, fast MKV / MOV stream copy, and WebM / GIF when optional FFmpeg is configured.</p>
+          <p data-i18n="f8.desc">Native MP4 without FFmpeg through the built-in Media Foundation encoder, fast MKV / MOV stream copy, and WebM / GIF when optional FFmpeg is configured.</p>
         </article>
         <article class="card reveal">
           <span class="card-icon"><svg class="ic"><use href="#i-globe"/></svg></span>
@@ -164,7 +164,7 @@
           <figcaption>
             <span class="shot-tag" data-i18n="shot.settings.tag">Settings</span>
             <h3 data-i18n="shot.settings.title">Tune it once</h3>
-            <p data-i18n="shot.settings.desc">Language, panel layout and snapping, recording countdown, format, quality, audio, hotkeys, opacity, output folder and FFmpeg.</p>
+            <p data-i18n="shot.settings.desc">Language, panel layout and snapping, recording countdown, format, quality, audio, microphone quality and noise reduction, border colour, hotkeys, opacity, output folder and FFmpeg.</p>
           </figcaption>
         </figure>
 
@@ -176,7 +176,7 @@
           <figcaption>
             <span class="shot-tag" data-i18n="shot.editor.tag">Editor</span>
             <h3 data-i18n="shot.editor.title">Annotate in seconds</h3>
-            <p data-i18n="shot.editor.desc">Shapes, arrows, text, numbered steps, mosaics, eraser, six colour swatches, OCR and smooth zoom for very large images — with unlimited undo.</p>
+            <p data-i18n="shot.editor.desc">Shapes, arrows, text, numbered steps, mosaics, eraser, custom colour swatches, improved OCR, a vertical scrollbar for tall images and smooth zoom — with unlimited undo.</p>
           </figcaption>
         </figure>
 
@@ -241,7 +241,7 @@
         <p class="section-desc" data-i18n="cli.desc">iRecord-cli.exe blocks until the file is encoded, prints one JSON object with --json, and returns meaningful exit codes. It is built for CI jobs, batch capture and AI agents.</p>
         <ul class="ticks">
           <li><span class="tick-dot"></span><span data-i18n="cli.p1">List monitors and capturable windows as JSON.</span></li>
-          <li><span class="tick-dot"></span><span data-i18n="cli.p2">Choose full screen, region or window; set duration, FPS, format, audio and mouse mode per run.</span></li>
+          <li><span class="tick-dot"></span><span data-i18n="cli.p2">Choose full screen, region or window; set duration, FPS, format, audio, mouse mode and border colour per run.</span></li>
           <li><span class="tick-dot"></span><span data-i18n="cli.p3">Exit codes: 0 success, 1 recording failed, 2 bad arguments.</span></li>
           <li><span class="tick-dot"></span><span data-i18n="cli.p4">Use --result-file when stdout cannot be captured.</span></li>
         </ul>
@@ -269,8 +269,8 @@
       <div class="dl-card reveal">
         <div class="dl-main">
           <p class="kicker" data-i18n="dl.kicker">Download</p>
-          <h2 data-i18n="dl.title">Get iRecord 1.6.7</h2>
-          <p class="section-desc" data-i18n="dl.desc">Framework-dependent single-file build for x86, x64 and ARM64. Unzip, keep ScreenRecorderLib.dll next to the executables, and run iRecord.exe.</p>
+          <h2 data-i18n="dl.title">Get iRecord 1.8.8</h2>
+          <p class="section-desc" data-i18n="dl.desc">Framework-dependent single-file build for x86 and x64, powered by the built-in native capture engine. Unzip, keep iRecordCapture.dll next to the executables, and run iRecord.exe.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://github.com/linimbus/iRecordWindowsPage/releases/latest" target="_blank" rel="noopener">
               <svg class="ic"><use href="#i-download"/></svg><span data-i18n="dl.cta">Download the latest release</span>
@@ -280,7 +280,7 @@
         <div class="dl-req">
           <h3 data-i18n="dl.req.title">Requirements</h3>
           <ul>
-            <li data-i18n="dl.req1">Windows 10 2004+ or Windows 11, x86 / x64 / ARM64</li>
+            <li data-i18n="dl.req1">Windows 10 2004+ or Windows 11, x86 / x64</li>
             <li data-i18n="dl.req2">.NET 10 Desktop Runtime (matching architecture)</li>
             <li data-i18n="dl.req3">Visual C++ 2015–2022 Redistributable (matching architecture)</li>
             <li data-i18n="dl.req4">FFmpeg only for MKV / MOV / WebM / GIF</li>
@@ -300,7 +300,7 @@
       </svg>
       <span>iRecord</span>
     </div>
-    <p class="footer-note" data-i18n="footer.note">Built with ScreenRecorderLib and FFmpeg. Requires an unlocked, interactive Windows desktop.</p>
+    <p class="footer-note" data-i18n="footer.note">Built with iRecord's native Windows Graphics Capture engine, Media Foundation and optional FFmpeg. Requires an unlocked, interactive Windows desktop.</p>
   </div>
 </footer>
 

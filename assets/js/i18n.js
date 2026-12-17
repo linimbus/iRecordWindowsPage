@@ -11,7 +11,7 @@
 
       "hero.badge": "Free · Native · Windows",
       "hero.title": "Screen recording,<br><em>without the clutter.</em>",
-      "hero.desc": "A tiny tray app for recording, seven screenshot modes, a large-image editor and a headless CLI — MP4, MKV, MOV, WebM and GIF, with global hotkeys, audio, mouse effects and eight languages.",
+      "hero.desc": "A tiny tray app with a native capture engine for full-screen, region and window recording — MP4, MKV, MOV, WebM and GIF, with global hotkeys, audio, click highlight effects, configurable border colour and a headless CLI.",
       "hero.cta.download": "Download for Windows",
 
       "features.kicker": "Features",
@@ -19,21 +19,21 @@
       "features.desc": "Built for quick captures: start from the tray or a hotkey, stop when you're done, and get a clean file in the folder you chose.",
 
       "f1.title": "Record every scenario",
-      "f1.desc": "Full screen, all screens, a dragged region or one window. A 3-second countdown, pause/resume, and one MP4 per monitor for all-screen recordings.",
+      "f1.desc": "Full screen, all screens, a dragged region or one window. A configurable countdown, pause/resume, and one MP4 per monitor for all-screen recordings.",
       "f2.title": "A frame that keeps up",
-      "f2.desc": "The red capture frame stays visible through the countdown and follows a recorded window while it moves or resizes.",
+      "f2.desc": "The capture frame stays visible through the countdown and follows a recorded window while it moves or resizes. Pick from eight preset colours or any custom colour (default #FF2222); the same colour applies to the countdown frame and CLI recording.",
       "f3.title": "Panel your way",
       "f3.desc": "Switch the tray panel between a horizontal row and a vertical column. Both snap magnetically to screen edges and the taskbar.",
       "f4.title": "Seven screenshot modes",
       "f4.desc": "Full screen, all screens, region, multi-region, window, scrolling window and scrolling region. Stop scrolling with Space or Esc and keep what was captured.",
       "f5.title": "An editor built for big images",
-      "f5.desc": "Eraser in three sizes, six square colour swatches with custom colours, OCR, resize and smooth wide-range zoom for very large or very long screenshots.",
+      "f5.desc": "Eraser in three sizes, customisable colour swatches, improved OCR and smooth wide-range zoom for very large or very long screenshots — with a vertical scrollbar when the zoomed image is taller than the window.",
       "f6.title": "Timed captures, any image",
       "f6.desc": "Timed screenshots count down and repeat (10 shots by default). Open the editor empty and load any PNG, JPEG, WebP or TIFF image.",
       "f7.title": "Headless CLI",
       "f7.desc": "iRecord-cli.exe records or captures screenshots with no UI and returns JSON. Synchronous, script-friendly and designed for LLM tool calls.",
       "f8.title": "Five output formats",
-      "f8.desc": "Native MP4 without FFmpeg, fast MKV / MOV stream copy, and WebM / GIF when optional FFmpeg is configured.",
+      "f8.desc": "Native MP4 without FFmpeg through the built-in Media Foundation encoder, fast MKV / MOV stream copy, and WebM / GIF when optional FFmpeg is configured.",
       "f9.title": "Eight languages, open source",
       "f9.desc": "English, Simplified and Traditional Chinese, Japanese, Korean, German, French and Spanish. About lists every third-party licence.",
 
@@ -43,10 +43,10 @@
 
       "shot.settings.tag": "Settings",
       "shot.settings.title": "Tune it once",
-      "shot.settings.desc": "Language, panel layout and snapping, recording countdown, format, quality, audio, hotkeys, opacity, output folder and FFmpeg.",
+      "shot.settings.desc": "Language, panel layout and snapping, recording countdown, format, quality, audio, microphone quality and noise reduction, border colour, hotkeys, opacity, output folder and FFmpeg.",
       "shot.editor.tag": "Editor",
       "shot.editor.title": "Annotate in seconds",
-      "shot.editor.desc": "Shapes, arrows, text, numbered steps, mosaics, eraser, six colour swatches, OCR and smooth zoom for very large images — with unlimited undo.",
+      "shot.editor.desc": "Shapes, arrows, text, numbered steps, mosaics, eraser, custom colour swatches, improved OCR, a vertical scrollbar for tall images and smooth zoom — with unlimited undo.",
       "shot.panel.tag": "Panel",
       "shot.panel.title": "One click away",
       "shot.panel.desc": "Horizontal or vertical, with magnetic snapping to screen edges and the taskbar. Pin, screenshot and record actions stay out of your way.",
@@ -65,21 +65,21 @@
       "cli.title": "Scriptable by design",
       "cli.desc": "iRecord-cli.exe blocks until the file is encoded, prints one JSON object with --json, and returns meaningful exit codes. It is built for CI jobs, batch capture and AI agents.",
       "cli.p1": "List monitors and capturable windows as JSON.",
-      "cli.p2": "Choose full screen, region or window; set duration, FPS, format, audio and mouse mode per run.",
+      "cli.p2": "Choose full screen, region or window; set duration, FPS, format, audio, mouse mode and border colour per run.",
       "cli.p3": "Exit codes: 0 success, 1 recording failed, 2 bad arguments.",
       "cli.p4": "Use --result-file when stdout cannot be captured.",
 
       "dl.kicker": "Download",
-      "dl.title": "Get iRecord 1.6.7",
-      "dl.desc": "Framework-dependent single-file build for x86, x64 and ARM64. Unzip, keep ScreenRecorderLib.dll next to the executables, and run iRecord.exe.",
+      "dl.title": "Get iRecord 1.8.8",
+      "dl.desc": "Framework-dependent single-file build for x86 and x64, powered by the built-in native capture engine. Unzip, keep iRecordCapture.dll next to the executables, and run iRecord.exe.",
       "dl.cta": "Download the latest release",
       "dl.req.title": "Requirements",
-      "dl.req1": "Windows 10 2004+ or Windows 11, x86 / x64 / ARM64",
+      "dl.req1": "Windows 10 2004+ or Windows 11, x86 / x64",
       "dl.req2": ".NET 10 Desktop Runtime (matching architecture)",
       "dl.req3": "Visual C++ 2015–2022 Redistributable (matching architecture)",
       "dl.req4": "FFmpeg only for MKV / MOV / WebM / GIF",
 
-      "footer.note": "Built with ScreenRecorderLib and FFmpeg. Requires an unlocked, interactive Windows desktop."
+      "footer.note": "Built with iRecord's native Windows Graphics Capture engine, Media Foundation and optional FFmpeg. Requires an unlocked, interactive Windows desktop."
     },
 
     zh: {
@@ -90,7 +90,7 @@
 
       "hero.badge": "免费 · 原生 · Windows",
       "hero.title": "录屏，<br><em>也可以很轻。</em>",
-      "hero.desc": "一个极简的 Windows 托盘工具：录制、7 种截图模式、大图编辑器和无头命令行，支持 MP4、MKV、MOV、WebM 与 GIF，内置全局快捷键、音频、鼠标效果和 8 种语言。",
+      "hero.desc": "一个极简的 Windows 托盘工具：自研原生引擎录制、7 种截图模式、大图编辑器和无头命令行，支持 MP4、MKV、MOV、WebM 与 GIF，内置全局快捷键、音频、鼠标点击高亮、可配置录制边框颜色和 8 种语言。",
       "hero.cta.download": "下载 Windows 版",
 
       "features.kicker": "功能",
@@ -98,21 +98,21 @@
       "features.desc": "为快速捕捉而设计：从托盘或快捷键开始，录完即停，文件直接保存到你指定的文件夹。",
 
       "f1.title": "各种场景都能录",
-      "f1.desc": "全屏、所有屏幕、框选区域或指定窗口；3 秒倒计时、暂停/继续，多屏录制每个显示器单独输出 MP4。",
-      "f2.title": "红框始终跟得上",
-      "f2.desc": "红色捕获框在倒计时期间持续显示，窗口录制时随窗口移动和缩放同步跟随。",
+      "f1.desc": "全屏、所有屏幕、框选区域或指定窗口；可配置倒计时、暂停/继续，多屏录制每个显示器单独输出 MP4。",
+      "f2.title": "录制外框始终跟得上",
+      "f2.desc": "捕获外框在倒计时期间持续显示，窗口录制时随窗口移动和缩放同步跟随。可从 8 个预设色块或任意自定义颜色中选择（默认 #FF2222），同时用于倒计时外框与无头 CLI 录制。",
       "f3.title": "面板随你摆放",
       "f3.desc": "控制面板可在横向单行与纵向单列间切换，两种布局都支持吸附到显示器边缘和任务栏。",
       "f4.title": "7 种截图模式",
       "f4.desc": "全屏、多屏、区域、多区域、窗口、滚动窗口和区域滚动；滚动中按 Space 或 Esc 提前停止，已截取部分仍会拼接保存。",
       "f5.title": "为超大图片打造的编辑器",
-      "f5.desc": "小/中/大三档橡皮擦、6 个可自定义的正方形色块、OCR、尺寸调整，以及超长/超大图片的流畅宽范围缩放。",
+      "f5.desc": "小/中/大三档橡皮擦、可自定义色块、经改进的 OCR 与超长/超大图片的流畅宽范围缩放；缩放后图片高度超过窗口时右侧自动显示纵向滚动条。",
       "f6.title": "定时截图与任意图片",
       "f6.desc": "定时截图倒计时后循环截取（默认 10 次）；也可打开空白编辑器，载入任意 PNG、JPEG、WebP 或 TIFF 图片。",
       "f7.title": "无头命令行",
       "f7.desc": "iRecord-cli.exe 无界面录制或截图并返回 JSON，同步阻塞、易脚本化，专为大模型工具调用设计。",
       "f8.title": "五种输出格式",
-      "f8.desc": "MP4 原生输出无需 FFmpeg；MKV / MOV 流复制快速封装；配置可选 FFmpeg 后支持 WebM / GIF。",
+      "f8.desc": "MP4 由内置 Media Foundation 编码器原生输出，无需 FFmpeg；MKV / MOV 流复制快速封装；配置可选 FFmpeg 后支持 WebM / GIF。",
       "f9.title": "8 种语言与开源声明",
       "f9.desc": "English、简体中文、繁體中文、日本語、한국어、Deutsch、Français、Español；关于窗口列出全部第三方许可。",
 
@@ -122,10 +122,10 @@
 
       "shot.settings.tag": "设置",
       "shot.settings.title": "一次调好",
-      "shot.settings.desc": "语言、面板布局与吸附、录制倒计时、格式、画质、音频、快捷键、透明度、输出目录与 FFmpeg。",
+      "shot.settings.desc": "语言、面板布局与吸附、录制倒计时、格式、画质、音频、麦克风采集质量与降噪、录制边框颜色、快捷键、透明度、输出目录与 FFmpeg。",
       "shot.editor.tag": "编辑器",
       "shot.editor.title": "秒级标注",
-      "shot.editor.desc": "形状、箭头、文字、编号、马赛克、橡皮擦、6 个色块、OCR 与超大图片流畅缩放，撤销不设上限。",
+      "shot.editor.desc": "形状、箭头、文字、编号、马赛克、橡皮擦、自定义色块、经改进的 OCR、超长图片纵向滚动条与流畅缩放，撤销不设上限。",
       "shot.panel.tag": "控制面板",
       "shot.panel.title": "一键即达",
       "shot.panel.desc": "横向或纵向排列，靠近屏幕边缘和任务栏自动吸附；置顶、截图与录制操作不挡视线。",
@@ -144,21 +144,21 @@
       "cli.title": "天生适合脚本",
       "cli.desc": "iRecord-cli.exe 会阻塞到编码完成，--json 只输出一个 JSON 对象，并返回明确的退出码。适合 CI、批量录制与 AI 代理调用。",
       "cli.p1": "以 JSON 列出显示器与可录制窗口。",
-      "cli.p2": "每次运行可指定全屏、区域或窗口，以及时长、帧率、格式、音频与鼠标模式。",
+      "cli.p2": "每次运行可指定全屏、区域或窗口，以及时长、帧率、格式、音频、鼠标模式与边框颜色。",
       "cli.p3": "退出码：0 成功，1 录制失败，2 参数错误。",
       "cli.p4": "无法捕获 stdout 时使用 --result-file。",
 
       "dl.kicker": "下载",
-      "dl.title": "获取 iRecord 1.6.7",
-      "dl.desc": "提供 x86、x64 与 ARM64 的框架依赖单文件构建。解压后保持 ScreenRecorderLib.dll 与可执行文件同目录，运行 iRecord.exe 即可。",
+      "dl.title": "获取 iRecord 1.8.8",
+      "dl.desc": "提供 x86 与 x64 的框架依赖单文件构建，使用内置自研原生录制引擎。解压后保持 iRecordCapture.dll 与可执行文件同目录，运行 iRecord.exe 即可。",
       "dl.cta": "下载最新版本",
       "dl.req.title": "环境要求",
-      "dl.req1": "Windows 10 2004+ 或 Windows 11，x86 / x64 / ARM64",
+      "dl.req1": "Windows 10 2004+ 或 Windows 11，x86 / x64",
       "dl.req2": ".NET 10 桌面运行时（与系统架构一致）",
       "dl.req3": "Visual C++ 2015–2022 运行库（与系统架构一致）",
       "dl.req4": "MKV / MOV / WebM / GIF 需要 FFmpeg",
 
-      "footer.note": "基于 ScreenRecorderLib 与 FFmpeg 构建。需要已登录且未锁屏的交互式 Windows 桌面。"
+      "footer.note": "使用自研原生 Windows Graphics Capture 引擎、Media Foundation 与可选 FFmpeg 构建。需要已登录且未锁屏的交互式 Windows 桌面。"
     }
   };
 
