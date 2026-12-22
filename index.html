@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>iRecord — Windows screen recorder, screenshots and editor</title>
-<meta name="description" content="iRecord 1.8.8 is a tiny Windows tray app with a native capture engine for screen recording, seven screenshot modes, large-image annotation and a headless CLI. MP4, MKV, MOV, WebM and GIF; x86 and x64.">
+<meta name="description" content="iRecord 1.9.1 is a tiny Windows tray app with a native capture engine for screen recording, seven screenshot modes, a full annotation editor with crop and region move, automatic updates and a headless CLI. MP4, MKV, MOV, WebM and GIF; x86 and x64.">
 <meta name="theme-color" content="#0b0d11">
 <meta property="og:type" content="website">
 <meta property="og:title" content="iRecord — Windows screen recorder, screenshots and editor">
-<meta property="og:description" content="Native recording, screenshots, a large-image editor and a headless CLI in a tiny tray app. MP4 / MKV / MOV / WebM / GIF for x86 and x64.">
+<meta property="og:description" content="Native recording, screenshots, a large-image editor with crop and region move, automatic updates and a headless CLI in a tiny tray app. MP4 / MKV / MOV / WebM / GIF for x86 and x64.">
 <meta property="og:image" content="assets/img/settings.png">
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/site.css">
@@ -29,6 +29,7 @@
   <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v11M7.8 10.6 12 14.8l4.2-4.2"/><path d="M4.5 16.5v2.2a1.8 1.8 0 0 0 1.8 1.8h11.4a1.8 1.8 0 0 0 1.8-1.8v-2.2"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5-10-6.5Z" fill="currentColor" stroke="none"/></symbol>
   <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m20 20-4.6-4.6M10.8 8v5.6M8 10.8h5.6"/></symbol>
+  <symbol id="i-update" viewBox="0 0 24 24"><path d="M12 18.5V5.5M6.8 10.7 12 5.5l5.2 5.2"/><path d="M5 19.5h14"/></symbol>
 </svg>
 
 <header class="site-header">
@@ -39,7 +40,7 @@
         <circle class="brand-dot" cx="20" cy="20" r="5.2"/>
       </svg>
       <span class="brand-name">iRecord</span>
-      <span class="brand-ver">1.8.8</span>
+      <span class="brand-ver">1.9.1</span>
     </a>
 
     <nav class="nav" aria-label="Main">
@@ -62,7 +63,7 @@
       <div class="hero-copy">
         <p class="badge"><span class="badge-dot"></span><span data-i18n="hero.badge">Free · Native · Windows</span></p>
         <h1 data-i18n="hero.title">Screen recording,<br><em>without the clutter.</em></h1>
-        <p class="lede" data-i18n="hero.desc">A tiny tray app with a native capture engine for full-screen, region and window recording — MP4, MKV, MOV, WebM and GIF, with global hotkeys, audio, click highlight effects, configurable border colour and a headless CLI.</p>
+        <p class="lede" data-i18n="hero.desc">A tiny tray app with a native capture engine for full-screen, region and window recording — MP4, MKV, MOV, WebM and GIF, with global hotkeys, audio, click highlight effects, configurable border colour, automatic updates and a headless CLI.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://github.com/linimbus/iRecordWindowsPage/releases/latest" target="_blank" rel="noopener">
             <svg class="ic"><use href="#i-download"/></svg><span data-i18n="hero.cta.download">Download for Windows</span>
@@ -86,7 +87,7 @@
           <div class="stage-frame"></div>
           <div class="rec-chip"><span class="rec-dot"></span>REC <b>00:12</b></div>
           <img class="float float-bar" src="assets/img/recording-bar.png" alt="" width="462" height="72">
-          <img class="float float-panel" src="assets/img/main-panel.png" alt="" width="534" height="60">
+          <img class="float float-panel" src="assets/img/main-panel.png" alt="" width="656" height="80">
         </div>
         <div class="stage-glow"></div>
       </div>
@@ -123,7 +124,7 @@
         <article class="card reveal">
           <span class="card-icon"><svg class="ic"><use href="#i-zoom"/></svg></span>
           <h3 data-i18n="f5.title">An editor built for big images</h3>
-          <p data-i18n="f5.desc">Eraser in three sizes, customisable colour swatches, improved OCR and smooth wide-range zoom for very large or very long screenshots — with a vertical scrollbar when the zoomed image is taller than the window.</p>
+          <p data-i18n="f5.desc">Plain and dashed lines, single and double arrows, cross and check marks, four-edge crop with undo, and movable image regions that leave white behind — plus a redesigned toolbar with 3 × 2 swatches, stacked text controls and smooth wide-range zoom for very large screenshots.</p>
         </article>
         <article class="card reveal">
           <span class="card-icon"><svg class="ic"><use href="#i-keyboard"/></svg></span>
@@ -141,9 +142,9 @@
           <p data-i18n="f8.desc">Native MP4 without FFmpeg through the built-in Media Foundation encoder, fast MKV / MOV stream copy, and WebM / GIF when optional FFmpeg is configured.</p>
         </article>
         <article class="card reveal">
-          <span class="card-icon"><svg class="ic"><use href="#i-globe"/></svg></span>
-          <h3 data-i18n="f9.title">Eight languages, open source</h3>
-          <p data-i18n="f9.desc">English, Simplified and Traditional Chinese, Japanese, Korean, German, French and Spanish. About lists every third-party licence.</p>
+          <span class="card-icon"><svg class="ic"><use href="#i-update"/></svg></span>
+          <h3 data-i18n="f9.title">Automatic updates, eight languages</h3>
+          <p data-i18n="f9.desc">Checks GitHub Releases through the official REST API, shows an upward arrow on the tray icon and an update button in the menu, then downloads, replaces and restarts. English, Simplified and Traditional Chinese, Japanese, Korean, German, French and Spanish are included.</p>
         </article>
       </div>
     </div>
@@ -158,31 +159,31 @@
       <div class="shots">
         <figure class="shot reveal">
           <button type="button" class="shot-media" data-full="assets/img/settings.png" data-cap-key="shot.settings.title">
-            <img src="assets/img/settings.png" alt="iRecord settings window" width="1410" height="1191" loading="lazy">
+            <img src="assets/img/settings.png" alt="iRecord settings window" width="1410" height="1539" loading="lazy">
             <span class="shot-zoom"><svg class="ic"><use href="#i-zoom"/></svg></span>
           </button>
           <figcaption>
             <span class="shot-tag" data-i18n="shot.settings.tag">Settings</span>
             <h3 data-i18n="shot.settings.title">Tune it once</h3>
-            <p data-i18n="shot.settings.desc">Language, panel layout and snapping, recording countdown, format, quality, audio, microphone quality and noise reduction, border colour, hotkeys, opacity, output folder and FFmpeg.</p>
+            <p data-i18n="shot.settings.desc">Language, panel layout and snapping, recording countdown, format, quality, audio, separate audio file export and format, microphone quality and noise reduction, border colour, hotkeys, opacity, output folder, OCR engine and FFmpeg.</p>
           </figcaption>
         </figure>
 
         <figure class="shot reveal">
           <button type="button" class="shot-media" data-full="assets/img/image-editor.png" data-cap-key="shot.editor.title">
-            <img src="assets/img/image-editor.png" alt="iRecord screenshot editor" width="1354" height="826" loading="lazy">
+            <img src="assets/img/image-editor.png" alt="iRecord screenshot editor" width="1399" height="975" loading="lazy">
             <span class="shot-zoom"><svg class="ic"><use href="#i-zoom"/></svg></span>
           </button>
           <figcaption>
             <span class="shot-tag" data-i18n="shot.editor.tag">Editor</span>
             <h3 data-i18n="shot.editor.title">Annotate in seconds</h3>
-            <p data-i18n="shot.editor.desc">Shapes, arrows, text, numbered steps, mosaics, eraser, custom colour swatches, improved OCR, a vertical scrollbar for tall images and smooth zoom — with unlimited undo.</p>
+            <p data-i18n="shot.editor.desc">Shapes, arrows, plain and dashed lines, double arrows, cross and check marks, text, numbered steps, mosaics, eraser, four-edge crop, region move, custom colour swatches, OCR, a vertical scrollbar for tall images and smooth zoom — with unlimited undo.</p>
           </figcaption>
         </figure>
 
         <figure class="shot shot-compact reveal">
           <button type="button" class="shot-media media-center" data-full="assets/img/main-panel.png" data-cap-key="shot.panel.title">
-            <img src="assets/img/main-panel.png" alt="iRecord control panel" width="492" height="60" loading="lazy">
+            <img src="assets/img/main-panel.png" alt="iRecord control panel" width="656" height="80" loading="lazy">
             <span class="shot-zoom"><svg class="ic"><use href="#i-zoom"/></svg></span>
           </button>
           <figcaption>
@@ -269,8 +270,8 @@
       <div class="dl-card reveal">
         <div class="dl-main">
           <p class="kicker" data-i18n="dl.kicker">Download</p>
-          <h2 data-i18n="dl.title">Get iRecord 1.8.8</h2>
-          <p class="section-desc" data-i18n="dl.desc">Framework-dependent single-file build for x86 and x64, powered by the built-in native capture engine. Unzip, keep iRecordCapture.dll next to the executables, and run iRecord.exe.</p>
+          <h2 data-i18n="dl.title">Get iRecord 1.9.1</h2>
+          <p class="section-desc" data-i18n="dl.desc">Framework-dependent single-file build for x86 and x64, powered by the built-in native capture engine. Unzip, keep iRecordCapture.dll next to the executables, and run iRecord.exe; automatic updates keep it current.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://github.com/linimbus/iRecordWindowsPage/releases/latest" target="_blank" rel="noopener">
               <svg class="ic"><use href="#i-download"/></svg><span data-i18n="dl.cta">Download the latest release</span>
