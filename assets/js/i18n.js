@@ -70,7 +70,7 @@
       "cli.p4": "Use --result-file when stdout cannot be captured.",
 
       "dl.kicker": "Download",
-      "dl.title": "Get iRecord 1.9.1",
+      "dl.title": "Download iRecord",
       "dl.desc": "Framework-dependent single-file build for x86 and x64, powered by the built-in native capture engine. Unzip, keep iRecordCapture.dll next to the executables, and run iRecord.exe; automatic updates keep it current.",
       "dl.cta": "Download the latest release",
       "dl.req.title": "Requirements",
@@ -149,7 +149,7 @@
       "cli.p4": "无法捕获 stdout 时使用 --result-file。",
 
       "dl.kicker": "下载",
-      "dl.title": "获取 iRecord 1.9.1",
+      "dl.title": "下载 iRecord",
       "dl.desc": "提供 x86 与 x64 的框架依赖单文件构建，使用内置自研原生录制引擎。解压后保持 iRecordCapture.dll 与可执行文件同目录，运行 iRecord.exe 即可；内置自动更新保持版本最新。",
       "dl.cta": "下载最新版本",
       "dl.req.title": "环境要求",

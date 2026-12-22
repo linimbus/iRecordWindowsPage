@@ -121,17 +121,6 @@ svg.ic {
 .brand-mark { width: 28px; height: 28px; color: var(--text); }
 .brand-dot { fill: var(--accent); }
 
-.brand-ver {
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--muted);
-  border: 1px solid var(--line-strong);
-  border-radius: 999px;
-  padding: 1px 8px;
-  transform: translateY(1px);
-}
-
 .nav {
   display: flex;
   gap: 26px;
@@ -883,7 +872,6 @@ button:focus-visible {
 @media (max-width: 560px) {
   .wrap { padding: 0 18px; }
   .header-inner { height: 60px; gap: 14px; }
-  .brand-ver { display: none; }
   .section { padding: 54px 0; }
   .cards { grid-template-columns: 1fr; }
   .card { padding: 22px 20px; }

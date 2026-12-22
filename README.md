@@ -2,9 +2,9 @@
 
 Landing page for [iRecord](https://github.com/linimbus/iRecordWindows) — a minimal native Windows screen recorder.
 
-Current release: **1.9.1** (x86 / x64).
+Release notes and x86 / x64 packages are published in this repository's Releases tab.
 
-Highlights in 1.9.1:
+Highlights:
 
 - Automatic updates through the official GitHub Releases REST API: tray icon upward arrow, tray menu update item, matching x86/x64 zip download, in-place file replacement and restart
 - Image editor: plain/dashed lines, single and double arrows, cross and check marks, four-edge crop with undo, movable image regions that leave white behind with undo
@@ -12,8 +12,6 @@ Highlights in 1.9.1:
 - Native capture engine (Windows Graphics Capture / D3D11 / Media Foundation), MP4 / MKV / MOV / WebM / GIF output
 - Configurable recording border colour with eight presets and custom colour, shared by the countdown frame and CLI `--border-color`
 - Seven screenshot modes, timed captures, batch OCR, OCR engines, eight UI languages and a headless CLI for automation
-
-Release notes and packages are published in this repository's Releases tab.
 
 Static site (HTML / CSS / vanilla JS) deployed with GitHub Pages:
 
