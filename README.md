@@ -6,12 +6,13 @@ Release notes and x86 / x64 packages are published in this repository's Releases
 
 Highlights:
 
-- Automatic updates through the official GitHub Releases REST API: tray icon upward arrow, tray menu update item, matching x86/x64 zip download, in-place file replacement and restart
-- Image editor: plain/dashed lines, single and double arrows, cross and check marks, four-edge crop with undo, movable image regions that leave white behind with undo
-- Redesigned image-editor toolbar: 3 × 2 colour swatches, stacked equal-width font/style/size controls, merged 3 × 3 action grid and mouse-wheel zoom
-- Native capture engine (Windows Graphics Capture / D3D11 / Media Foundation), MP4 / MKV / MOV / WebM / GIF output
+- Local MCP server (Streamable HTTP): `list_screens`, `screenshot` and `record_start` / `pause` / `resume` / `status` / `stop` across all monitors, with auto-start, optional Bearer authentication, loopback / LAN / IPv4 / IPv6 binding, a one-click service guide and a tray menu **Check for updates** entry
+- Image editor: selectable OCR text boxes over recognised lines (click, drag or Ctrl+A, auto-copied to the clipboard and cached per image), pin-on-top and hideable toolbar (hidden by default), plain/dashed lines, single and double arrows, cross and check marks, four-edge crop and movable image regions with unlimited undo
+- Settings window with left-hand tabs: General, Recording, Screenshot, MCP server and Output & tools, with recording / screenshot hotkeys edited inline and aligned control widths
+- Tray menu submenus for recording and screenshots, plus automatic updates through the official GitHub Releases REST API: tray icon upward arrow, tray menu update item, matching x86/x64 zip download, in-place file replacement and restart
+- Native capture engine (Windows Graphics Capture / D3D11 / Media Foundation), embedded in the executables; MP4 / MKV / MOV / WebM / GIF output
 - Configurable recording border colour with eight presets and custom colour, shared by the countdown frame and CLI `--border-color`
-- Seven screenshot modes, timed captures, batch OCR, built-in RapidOCR with DirectML GPU / CPU fallback, small / mobile models, configurable model cache timeout, external OCR engines, eight UI languages and a headless CLI for automation
+- Seven screenshot modes, timed captures, batch OCR, external OpenAI-compatible OCR engines (for example iOCR), eight UI languages and a headless CLI for automation
 
 Static site (HTML / CSS / vanilla JS) deployed with GitHub Pages:
 
